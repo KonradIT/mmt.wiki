@@ -23,6 +23,7 @@ To import media from a GoPro HERO9/10/11 over USB Ethernet (GoPro Connect), whil
 
 ```bash
 .\mmt.exe import --input "172.23.120.51" --output "C:\Users\konrad\Videos\Projects" --name "MadridXmas" --range "22-12-2022,30-12-2022" --camera gopro --connection connect --skip_aux "false"
+```
 
 To import media from a GoPro camera over WiFi to the current directory
 
