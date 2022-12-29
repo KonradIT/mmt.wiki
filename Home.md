@@ -1,5 +1,5 @@
 # How To Use MMT
 
-- [Installing](/installing)
+- [Installing](installing)
 - [Commands](/commands)
 - [Example usecases](/examples)
