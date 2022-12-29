@@ -45,6 +45,18 @@ To import media from a DJI drone's SD card
 
 The cool part is, both Insta360 and DJI footage will be on the same project directory, and the files will be organized by day/location
 
+```
+C:\USERS\KONRA\VIDEOS\PROJECTS\ELESCORIALUAV
+├───21-12-2022
+│   └───Air 2S
+│       ├───El Escorial España
+│       │   ├───photos
+│       │   └───videos
+│       └───San Lorenzo de El Escorial España
+│           ├───photos
+│           └───videos
+```
+
 ### update: updates your camera
 
 -   `--input`: A directory pointing to your SD card, MTP or GoPro Connect not supported
