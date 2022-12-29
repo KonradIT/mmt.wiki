@@ -4,3 +4,7 @@ Right now, binaries will be provided via the GitHub Actions builder: https://git
 
 Download the binary for your OS and move it to an executable PATH (eg: `/usr/bin/`).
 
+
+### Dependencies:
+
+The program will call FFmpeg for several tasks including transcoding/merging/extracting metadata. Make sure it's installed and in your PATH.
