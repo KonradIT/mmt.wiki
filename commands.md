@@ -14,8 +14,10 @@
 -   `--range`: Date range, for example: `12-03-2021,15-03-2021`
 -   `--skip_aux`: Skips `.THM`, `.LRV` files on GoPro cameras and .SRT files on DJI systems
 -   `--sort_by`: Sort by: `camera, location` (default: `camera, location` true)
+
 -   GoPro specific:
 	-   `--connection`: `sd_card`/`connect`
+	-   `--tag_names`: Tag names for number of HiLight tags in last 10s of video, each position being the amount, eg: 'marked 1,good stuff,important' => num of tags: 1,2,3"
 
 Examples:
 
