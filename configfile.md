@@ -4,6 +4,8 @@ The location of the file is: `~/.mmt.yaml`. It is not created automatically.
 
 By default mmt will not use any config file, but you can change some aspects of the software only via this config file, as well put the values of the different CLI flags into the file to save time.
 
+You can check out some sample config files for different cameras and importing modes: [./config](https://github.com/KonradIT/mmt/tree/development/config)
+
 Example, if you only want to use the software to import media from GoPros wirelessly:
 
 ```yaml
@@ -25,6 +27,7 @@ Supported keys for `import` command:
 - sort_by
 - skip_aux
 - connection
+- tag_names
 
 #### Location
 
