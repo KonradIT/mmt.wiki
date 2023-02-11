@@ -29,7 +29,7 @@ Supported keys for `import` command:
 - connection
 - tag_names
 
-#### Location
+### Location:
 
 Location.* keys will impact anything related to order of import that uses location info.
 
@@ -66,6 +66,18 @@ return fmt.Sprintf("%s %s", address.City, address.Country)
 return address.Country
 ```
 
-#### Camera: DJI
+### Camera: DJI
 
-- srt: Folder for SRT files
+Prefix: `dji`
+
+| Key | Description | Default | Example |
+|-----|-------------|---------|---------|
+| srt | Folder for SRT files | "" | `  srt: 'srt files'` | 
+
+### Camera: GoPro
+
+Prefix: `gopro`
+| Key | Description | Default | Example |
+|-----|-------------|---------|---------|
+| gps_fix | Only use the following GPS fix values | `2, 3 // ==> 3d lock, 2d lock` | ` 2` | 
+| gps_accuracy | Only GPS accuracy values equal or above to this setting will be used | 500 | 450 |
