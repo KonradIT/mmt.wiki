@@ -2,7 +2,7 @@
 
 ### import: import camera footage
 
--   `--input`: *MANDATORY* Either one of these:
+-   `--input`: Either one of these:
 	-   A directory pointing to your SD card, on Windows it would be a letter (eg: `E:\`)
 	-   USB Ethernet IP (v4) bound to a GoPro Connect connection (GoPro HERO8, HERO9) / OpenGoPro (>HERO9)
 	-   `10.5.5.9` if connected to a GoPro wirelessly
@@ -14,6 +14,11 @@
 -   `--range`: Date range, for example: `12-03-2021,15-03-2021`
 -   `--skip_aux`: Skips `.THM`, `.LRV` files on GoPro cameras and .SRT files on DJI systems
 -   `--sort_by`: Sort by: `camera, location` (default: `camera, location` true)
+-   `--camera_name`: Camera name
+
+- Helper shortcuts:
+    -  `--use_gopro`: Use the first GoPro available. Order: USB Ethernet > SD card. Errors out if no GoPro is found
+    -  `--use_insta360`: Use the first Insta360 available. Errors out if no Insta360 is found
 
 -   GoPro specific:
 	-   `--connection`: `sd_card`/`connect`
@@ -96,3 +101,5 @@ Will show you devices plugged in to make importing easier.
 🔌 GoPro cameras via Connect (USB Ethernet):
         📹 0 - 172.23.120.51 (HERO11 Black - H22.01.02.01.00)
 ```
+
+### calendar: display an ascii calendar of days when media was captured
